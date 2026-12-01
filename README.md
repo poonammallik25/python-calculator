@@ -29,7 +29,7 @@ python calculator.py
 Requires Python 3.8+. No installation of packages needed.
 
 ## 📸 Example
-
+![Calculator demo](screenshots/demo.png)
 ```
 calc> (2 + 3) * 4 ** 2 / 5
   = 16
